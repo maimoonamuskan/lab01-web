@@ -1,0 +1,33 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #212529;
+}
+
+.intro {
+    background-color: #e8f1ff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #a8c5eb;
+    border-radius: 12px;
+}
+
+#contact {
+    border-top: 2px solid #0d6efd;
+    padding-top: 16px;
+}
+
+.card {
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 575.98px) {
+    .intro {
+        padding: 16px;
+    }
+}
